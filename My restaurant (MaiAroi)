@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaiAroi Restaurant</title>
+</head>
+<body>
+    <header>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEL1e5quX6WrZ59eW25IpaNlhvAkFNUFThuubRHDvdyXrebPXTZwgEvPM&s=10" id="header-img"alt="MaiAroi" width="300" height="300">
+        <h1>MaiAroi</h1>
+        <nav id="nav-bar">
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#order-form">Order</a></li>
+            </ul>
+        </nav>
+        <main id="menu">
+            <!-- Menu Section -->
+            <section id="menu">
+                <h2>Our Menu : </h2>
+                <!-- Menu Items/Img -->
+                <article>
+                    <figure>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSux64cZgl1CP-X82oBgnUnUAyMe3r2ELuNFwaqNDmOFA&s=10" alt="Tempura" width="300" height="300">
+                    </figure>
+                    <h3>Tempura</h3>
+                    <p>Deliciously crispy and tender, our tempura is made with the freshest ingredients and a special batter for the perfect texture.</p>
+                </article>
+                <article>
+                    <figure>
+                    <img src="https://png.pngtree.com/png-vector/20240719/ourmid/pngtree-japanese-tempura-udon-noodles-soup-png-image_12978511.png" alt="Udon" width="300" height="300">
+                    </figure>
+                    <h3>Udon</h3>
+                    <p>Our signature udon noodles are served in a rich, savory broth and topped with fresh vegetables and tender pieces of chicken.</p>
+                </article>
+                <article>
+                    <figure>
+                    <img src="https://png.pngtree.com/png-clipart/20240313/original/pngtree-traditional-japanese-food-sushi-sashimi-png-image_14581648.png" alt="Sashimi" width="300" height="300">
+                    </figure>
+                    <h3>Sashimi</h3>
+                    <p>Fresh, high-quality fish sliced into thin pieces and served with soy sauce and wasabi.</p>
+                </article>
+            </section>
+        </main>
+        <!-- Order Form Section -->
+        <main id="order-form">
+            <section id="order-form">
+                <h2>Place Your Order</h2>
+                <form>
+                    <!-- Tempura -->
+                    <input type="checkbox" name="tempura">tempura<br>
+                    <label for="tempura">Tempura:</label>
+                    <ilabel for="tempura-quantity">Quantity:</label>
+                        <input type="number" name="tempura-quantity" min="0" max="10" placeholder="Quantity"><br>
+                    <!-- Udon -->
+                    <input type="checkbox" name="udon">udon<br>
+                    <label for="udon">Udon:</label>
+                    <label for="udon-quantity">Quantity:</label>
+                        <input type="number" name="udon-quantity" min="0" max="10" placeholder="Quantity"><br>
+                    <!-- Sashimi -->
+                    <input type="checkbox" name="sashimi">sashimi<br>
+                    <label for="sashimi">Sashimi:</label>
+                    <label for="sashimi-quantity">Quantity:</label>
+                    <input type="number" name="sashimi-quantity" min="0" max="10" placeholder="Quantity"><br>
+
+                    <!-- Special Instructions -->
+                    <label for="special-instructions">Special Instructions:</label><br>
+                    <textarea name="special-instructions" placeholder="Special Instructions"></textarea><br><br>
+                    <input type="submit" value="Submit Order"><br>    
+                </form>
+            </section>
+        </main>
+    </header>
+</body>
+</html>
